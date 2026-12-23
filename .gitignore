@@ -1,0 +1,32 @@
+
+# .NET build output
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+*.rsuser
+
+# IDE settings
+.vs/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+# Keep development logging configuration tracked
+# appsettings.Development.json
+
+# Node.js (for future frontend)
+node_modules/
+dist/
+.next/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
